@@ -1,13 +1,4 @@
-# 💫 About Me:
-🔭 Currently focused on conducting functional, usability, and performance testing for Android applications.
 
-👯 Open to collaborating on automation testing initiatives that enhance app quality, reliability, and testing efficiency.
-
-🤝 Interested in exploring and mastering advanced mobile automation tools, including Appium and related frameworks.
-
-🌱 Continuously learning mobile app automation testing frameworks and best practices.
-
-💬 Feel free to ask me about manual testing, mobile automation strategies, test case design, and quality assurance techniques.
 
 
 
