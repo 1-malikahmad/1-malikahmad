@@ -20,7 +20,7 @@
   <img
     alt="GitHub Streak Stats"
     src="https://streak-stats.demolab.com/?user=1-malikahmad&hide_border=true&border_radius=16&background=050B18&border=1E3A5F&stroke=0EA5E9&ring=38BDF8&fire=22D3EE&currStreakLabel=7DD3FC&sideLabels=94A3B8&sideNums=F1F5F9&currStreakNum=38BDF8&dates=64748B"
-    style="pointer-events: none; max-width: 100%;"
+    style="width: 100%; max-width: 700px; pointer-events: none;"
   />
 </p>
 
