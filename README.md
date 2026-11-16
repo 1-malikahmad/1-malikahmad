@@ -5,7 +5,7 @@
 ## 🌐 Socials:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:malikahmad0139@gmail.com) 
 
-# 💻 Tech Stack:
+# Tech Stack:
 ![Appium](https://img.shields.io/badge/Appium-EE376D?style=for-the-badge&logo=appium&logoColor=white)
 ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=for-the-badge&logo=jest&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white) 
 <br></br>
@@ -15,7 +15,7 @@
 
 
 
-# 📊 GitHub Stats:
+# GitHub Stats:
 <p align="center">
   <img
     alt="GitHub Streak Stats"
