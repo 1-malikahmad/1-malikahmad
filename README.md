@@ -18,11 +18,11 @@
 # 📊 GitHub Stats:
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=1-malikahmad&theme=tokyonight"
-    style="pointer-events: none;"
+    alt="GitHub Streak Stats"
+    src="https://streak-stats.demolab.com/?user=1-malikahmad&hide_border=true&border_radius=16&background=0D0221&border=7B2FBE&stroke=5A189A&ring=C77DFF&fire=FF2E97&currStreakLabel=00F5D4&sideLabels=E0AAFF&sideNums=FFFFFF&currStreakNum=00F5D4&dates=9D4EDD"
+    style="pointer-events: none; max-width: 100%;"
   />
 </p>
-
 
 
 
