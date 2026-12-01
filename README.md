@@ -14,18 +14,6 @@
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) 
 
 
-
-# GitHub Stats:
-<p align="center">
-  <img
-    alt="GitHub Streak Stats"
-    src="https://YOUR-VERCEL-APP.vercel.app/api/?user=1-malikahmad&hide_border=true&border_radius=16&background=050B18&border=1E3A5F&stroke=0EA5E9&ring=38BDF8&fire=22D3EE&currStreakLabel=7DD3FC&sideLabels=94A3B8&sideNums=F1F5F9&currStreakNum=38BDF8&dates=64748B"
-    style="width: 100%; max-width: 700px; pointer-events: none;"
-  />
-</p>
-
-
-
 ---
 [![](https://visitcount.itsvg.in/api?id=1-malikahmad&icon=0&color=0)](https://visitcount.itsvg.in)
 
