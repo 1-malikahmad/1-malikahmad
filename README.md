@@ -14,10 +14,11 @@
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) 
 
 
-
+# Github Stats:
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=1-malikahmad&background=0D1117&ring=00e5ff&fire=00e5ff&currStreakLabel=00e5ff&sideLabels=ffffff&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff&border=00e5ff&border_radius=10" alt="GitHub Streak" style="width: 700px; height: 276px; max-width: 100%; margin: 0 12px; pointer-events: none;" />
+  <img src="https://streak-stats.demolab.com/?user=1-malikahmad&background=0D1117&ring=00e5ff&fire=00e5ff&currStreakLabel=00e5ff&sideLabels=ffffff&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff&border=0D1117&border_radius=10" alt="GitHub Streak" style="width: 700px; height: 276px; max-width: 100%; margin: 0 12px; pointer-events: none; border-radius: 10px;" />
 </p>
+
 
 ---
 [![](https://visitcount.itsvg.in/api?id=1-malikahmad&icon=0&color=0)](https://visitcount.itsvg.in)
