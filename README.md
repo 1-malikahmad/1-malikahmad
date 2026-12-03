@@ -16,9 +16,8 @@
 
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=1-malikahmad&background=0D1117&ring=00e5ff&fire=00e5ff&currStreakLabel=00e5ff&sideLabels=ffffff&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff&border=36454F&border_radius=10" width="700" height="300" hspace="12" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=1-malikahmad&background=0D1117&ring=00e5ff&fire=00e5ff&currStreakLabel=00e5ff&sideLabels=ffffff&sideNums=ffffff&currStreakNum=ffffff&dates=ffffff&border=00e5ff&border_radius=10" alt="GitHub Streak" style="width: 700px; height: 276px; max-width: 100%; margin: 0 12px; pointer-events: none;" />
 </p>
-
 
 ---
 [![](https://visitcount.itsvg.in/api?id=1-malikahmad&icon=0&color=0)](https://visitcount.itsvg.in)
